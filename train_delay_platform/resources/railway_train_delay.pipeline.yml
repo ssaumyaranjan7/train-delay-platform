@@ -1,0 +1,14 @@
+resources:
+  pipelines:
+    railway_train_delay:
+      name: railway_train_delay
+      libraries:
+        - glob:
+            include: ../src/transformations/**
+      catalog: workspace
+      channel: CURRENT
+      continuous: false
+      photon: true
+      root_path: ../src
+      schema: train_delay
+      serverless: true

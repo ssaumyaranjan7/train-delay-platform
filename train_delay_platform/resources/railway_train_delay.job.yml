@@ -1,0 +1,24 @@
+resources:
+  jobs:
+    railway_train_delay:
+      name: railway_train_delay
+      tasks:
+        - task_key: pipeline-task-bf1928a2-9994-4469-8e8c-238951ab6cd9
+          disabled: false
+          email_notifications: {}
+          pipeline_task:
+            pipeline_id: bf1928a2-9994-4469-8e8c-238951ab6cd9
+          run_if: ALL_SUCCESS
+          timeout_seconds: 0
+      continuous:
+        pause_status: PAUSED
+        task_retry_mode: ON_FAILURE
+      email_notifications:
+        on_failure:
+          - ssaumyaranjan7@gmail.com
+      max_concurrent_runs: 1
+      notification_settings:
+        no_alert_for_skipped_runs: true
+      performance_target: PERFORMANCE_OPTIMIZED
+      timeout_seconds: 0
+      webhook_notifications: {}
